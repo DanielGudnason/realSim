@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title description">
+  <title id="title">How RealSim turns plucks into WAV files</title>
+  <desc id="description">main.rs configures a simulation. The simulation schedules pluck profiles on a common spatial grid, advances one string model and samples its motion with three pickups. It returns recordings to the caller for WAV output.</desc>
+  <style>
+    .file { font-family: Menlo, Consolas, monospace; font-size: 17px; font-weight: bold; fill: #105e62 }
+    .label { font-family: Arial, Helvetica, sans-serif; fill: #18374a; font-weight: bold; font-size: 20px }
+    .body { font-family: Arial, Helvetica, sans-serif; font-size: 18px; fill: #18374a }
+    .panel { fill: white; stroke: #aac7cd; stroke-width: 1.5 }
+    .link { fill: none; stroke: #375968; stroke-width: 2.5 }
+    .trace { stroke: #087c78; stroke-width: 3; fill: none; stroke-linejoin: round; stroke-linecap: round }
+    .axis { stroke: #9db8c1; stroke-width: 1.5; stroke-dasharray: 4 4 }
+  </style>
+  <rect width="900" height="510" rx="14" fill="#f8fafc"/>
+  <rect class="panel" x="22" y="18" width="856" height="56" rx="8"/>
+  <text class="file" x="46" y="52">main.rs</text>
+  <text class="body" x="220" y="52">Set the string properties, pluck times, pickups and duration</text>
+  <path class="link" d="M450 74V108M442 100L450 108L458 100"/>
+  <text class="body" x="465" y="98">SimulationConfig</text>
+
+  <rect x="22" y="112" width="856" height="269" rx="10" fill="#e2f1f0" stroke="#83b9b6" stroke-width="1.5"/>
+  <text class="file" x="46" y="146">simulation.rs</text>
+  <text class="body" x="220" y="146">Schedule plucks and collect one sample per pickup at each step</text>
+  <g text-anchor="middle">
+    <rect class="panel" x="46" y="166" width="232" height="156" rx="8"/>
+    <text class="label" x="162" y="196">Pluck shape</text>
+    <path class="axis" d="M78 266H246"/>
+    <path class="trace" d="M78 266L138 217L246 266"/>
+    <circle cx="138" cy="217" r="5" fill="#b54d17"/>
+    <text class="file" x="162" y="303">excitation.rs</text>
+
+    <path class="link" d="M278 244H330M322 236L330 244L322 252"/>
+    <rect class="panel" x="334" y="166" width="232" height="156" rx="8"/>
+    <text class="label" x="450" y="196">String motion</text>
+    <path class="axis" d="M366 244H534"/>
+    <path d="M366 244Q409 290 450 246T534 244" fill="none" stroke="#84bdb9" stroke-width="2.5"/>
+    <path class="trace" d="M366 244Q408 188 450 240T534 244"/>
+    <circle cx="366" cy="244" r="4" fill="#18374a"/>
+    <circle cx="534" cy="244" r="4" fill="#18374a"/>
+    <path d="M408 211V275" stroke="#b54d17" stroke-dasharray="3 3" stroke-width="1.5"/>
+    <circle cx="408" cy="215" r="5" fill="#b54d17"/>
+    <text class="file" x="450" y="303">model.rs</text>
+
+    <path class="link" d="M566 244H618M610 236L618 244L610 252"/>
+    <rect class="panel" x="622" y="166" width="232" height="156" rx="8"/>
+    <text class="label" x="738" y="196">Pickup signals</text>
+    <!-- Displacement, velocity and acceleration over the first 5 ms, drawn to separate scales. -->
+    <g class="trace" stroke-width="2">
+      <path d="M654 214H714L720 228H756L762 214H822"/>
+      <path d="M654 244H714L715 252H720L721 244H755L756 236H761L762 244H822"/>
+      <path d="M654 269H713L714 277L715 269H719L720 261L721 269H755L756 261L757 269H761L762 277L763 269H822"/>
+    </g>
+    <text class="file" x="738" y="303">transduction.rs</text>
+  </g>
+  <text class="file" x="46" y="359">grid.rs</text>
+  <text class="body" x="220" y="359">Shared positions along the string and time between samples</text>
+  <path class="link" d="M450 381V432M442 424L450 432L458 424"/>
+  <text class="body" x="465" y="412">One recording per pickup</text>
+  <rect class="panel" x="22" y="436" width="856" height="56" rx="8"/>
+  <text class="file" x="46" y="470">output.rs</text>
+  <text class="body" x="220" y="470">Validate and normalize each recording, then write a mono WAV file</text>
+</svg>

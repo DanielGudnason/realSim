@@ -105,3 +105,13 @@ the timing of the pickups and the generated WAV files.
 
 - [The damped plucked string](docs/simple_harmonic_pluck_spec.md) explains the wave equation, the numerical method and the pickup measurements.
 - [Multiple plucks](docs/multiple_plucks_spec.md) explains how a new pluck preserves the string’s velocity while it is vibrating.
+
+## TODO
+
+- [ ] Load physical parameters and excitation sequences, such as a series of plucks, from a configuration file.
+- [ ] Let each event in an excitation sequence specify a musical note.
+- [ ] Read notes and excitation timing from a MIDI file.
+- [ ] Add a voice manager to run multiple simulations at once so several notes can sound together (polyphony).
+- [ ] Render audio in real time.
+- [ ] Accept live MIDI input.
+- [ ] Support MIDI Polyphonic Expression (MPE) so players can control pitch and other parameters independently for each note.

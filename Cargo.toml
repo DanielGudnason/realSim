@@ -1,0 +1,53 @@
+[package]
+name = "realsim"
+version = "0.1.0"
+edition = "2024"
+# proptest 1.12 (dev-dependency) needs 1.88; edition 2024 alone needs 1.85.
+rust-version = "1.88"
+
+[dependencies]
+hound = "3.5"
+ndarray = "0.17"
+
+[dev-dependencies]
+proptest = { version = "1.12", default-features = false, features = ["std"] }
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "forbid"                   # change to "deny" plus a scoped #[expect] if a module truly needs unsafe
+missing_debug_implementations = "warn"
+missing_docs = "warn"                    # every public item is documented
+unreachable_pub = "warn"                 # nudges toward pub(crate) for items outside the public API
+unused_lifetimes = "warn"
+redundant_lifetimes = "warn"
+trivial_numeric_casts = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[lints.clippy]
+# Groups at priority -1, so the individual entries below override them.
+pedantic = { level = "warn", priority = -1 }
+
+# Pedantic lints that fight numerical code. Physics uses u, c, x, t, n, dx, dt.
+many_single_char_names = "allow"
+similar_names = "allow"
+must_use_candidate = "allow"             # too noisy; add #[must_use] by judgement instead
+
+# Concurrency (nursery lints, enabled one by one).
+significant_drop_in_scrutinee = "warn"   # guard held through a match / if let / while let body
+significant_drop_tightening = "warn"     # guards held longer than needed
+
+# Unsafe hygiene (restriction lints).
+undocumented_unsafe_blocks = "warn"
+unnecessary_safety_comment = "warn"
+multiple_unsafe_ops_per_block = "warn"
+
+# Suppression hygiene: push toward #[expect(..., reason = "...")].
+allow_attributes = "warn"
+allow_attributes_without_reason = "warn"
+
+# Make costs and debugging leftovers visible.
+clone_on_ref_ptr = "warn"                # write Arc::clone(&x), so refcount bumps read differently from deep copies
+mutex_atomic = "warn"                    # Mutex<bool> and similar should be atomics
+unwrap_used = "warn"                     # prefer expect("invariant") or ?, outside tests
+dbg_macro = "warn"
+todo = "warn"

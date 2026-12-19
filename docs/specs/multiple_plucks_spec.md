@@ -1,5 +1,9 @@
 # RealSim 002 - Multiple Plucks
 
+| Implementation status | Spec created | Implementation first committed |
+| --- | --- | --- |
+| Implemented | 2026-12-15 | 2026-12-18 |
+
 This spec follows RealSim 001, "The Damped Plucked String" (`docs/specs/simple_harmonic_pluck_spec.md`). Everything
 in RealSim 001 still applies unless this document says otherwise.
 

@@ -1,5 +1,9 @@
 # RealSim 001 - The Damped Plucked String
 
+| Implementation status | Spec created | Implementation first committed |
+| --- | --- | --- |
+| Implemented | 2026-12-15 | 2026-12-18 |
+
 This is the first spec for RealSim. RealSim will generate instruments through physical simulation. The backend
 is built with Rust. We might take in other languages for GPU optimization later on, but for now, we use Rust.
 

@@ -3,7 +3,7 @@ export const meta = {
   description:
     'Plan a Rust implementation from a spec, gate the plan on an architecture review (rejection blocks with questions for the human), then run up to three implement-and-review rounds that stop early only when the architecture, code and test reviewers all approve.',
   whenToUse:
-    'Implementing a spec in docs/ end to end. Run with args {"spec": "docs/<spec>.md"}. After a blocked plan review, answer the questions and rerun with {"spec": "...", "answers": "..."}.',
+    'Implementing a spec in docs/specs/ end to end. Run with args {"spec": "docs/specs/<spec>.md"}. After a blocked plan review, answer the questions and rerun with {"spec": "...", "answers": "..."}.',
   phases: [
     { title: 'Plan', detail: 'planner writes docs/plans/<spec>.plan.md from the spec' },
     { title: 'Plan review', detail: 'architecture review of the plan; rejection blocks with questions for the human' },
@@ -23,7 +23,7 @@ const input = typeof args === 'string' ? { spec: args } : (args ?? {})
 if (!input.spec) {
   return {
     status: 'error',
-    message: 'No spec given. Run with args {"spec": "docs/<spec>.md"}, optionally with "answers" after a blocked plan review.',
+    message: 'No spec given. Run with args {"spec": "docs/specs/<spec>.md"}, optionally with "answers" after a blocked plan review.',
   }
 }
 

@@ -1,7 +1,7 @@
 # Plan review: RealSim 001, the damped plucked string
 
 - Plan: `docs/plans/simple_harmonic_pluck_spec.plan.md`
-- Spec: `docs/simple_harmonic_pluck_spec.md`
+- Spec: `docs/specs/simple_harmonic_pluck_spec.md`
 - Current code: greenfield. `Cargo.toml` has no dependencies and no `[lints]`, and `src/main.rs` is hello-world
   (from `scan.sh`).
 - Skills applied: rust-architecture-review in design-document mode, and rust-testing.

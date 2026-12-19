@@ -1,6 +1,6 @@
 # RealSim 002 - Multiple Plucks
 
-This spec follows RealSim 001, "The Damped Plucked String" (`docs/simple_harmonic_pluck_spec.md`). Everything
+This spec follows RealSim 001, "The Damped Plucked String" (`docs/specs/simple_harmonic_pluck_spec.md`). Everything
 in RealSim 001 still applies unless this document says otherwise.
 
 RealSim 001 plucked the string a single time, at the start of the simulation. The goal of this spec is to

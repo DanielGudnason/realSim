@@ -32,7 +32,7 @@ sections matter here.
 - [ ] 6. Check the result against "Test quality checklist"
 ```
 
-**1–2. Contract first.** Read the spec in `docs/` and the item's docs. Ask
+**1–2. Contract first.** Read the spec in `docs/specs/` and the item's docs. Ask
 what a caller relies on: outputs, errors, invariants, side effects. Test that,
 not the current implementation. List edge cases explicitly: empty, one
 element, zero, negative, maximum, NaN and infinity, boundaries such as the

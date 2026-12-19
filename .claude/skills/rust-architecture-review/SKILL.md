@@ -22,7 +22,7 @@ code is the one in the rust-implementation skill. This skill is about finding
 where code or a design departs from it in ways that matter.
 
 Context for this repository: RealSim simulates instruments physically. The
-specs in `docs/` describe a pipeline (excitation → physical model →
+specs in `docs/specs/` describe a pipeline (excitation → physical model →
 transduction → output), and they anticipate real-time playback and GPU work.
 Judge designs against where the project is going, not only against what the
 code does today.

@@ -103,8 +103,8 @@ step corresponds to one audio sample.
 Run `cargo test` to check the string’s pitch and decay, how plucks combine,
 the timing of the pickups and the generated WAV files.
 
-- [The damped plucked string](docs/simple_harmonic_pluck_spec.md) explains the wave equation, the numerical method and the pickup measurements.
-- [Multiple plucks](docs/multiple_plucks_spec.md) explains how a new pluck preserves the string’s velocity while it is vibrating.
+- [The damped plucked string](docs/specs/simple_harmonic_pluck_spec.md) explains the wave equation, the numerical method and the pickup measurements.
+- [Multiple plucks](docs/specs/multiple_plucks_spec.md) explains how a new pluck preserves the string’s velocity while it is vibrating.
 
 ## TODO
 

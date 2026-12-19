@@ -21,7 +21,7 @@ work in small steps and let them check you constantly.
 
 This repository simulates physical instruments: numerical hot loops (time
 stepping over arrays), audio output, and possibly real-time playback and
-parallelism later. Specs live in `docs/`. The sections on performance, floats
+parallelism later. Specs live in `docs/specs/`. The sections on performance, floats
 and real-time threads therefore matter more here than in a typical crate.
 
 ## Workflow
@@ -29,7 +29,7 @@ and real-time threads therefore matter more here than in a typical crate.
 Copy this checklist into your notes and tick it off:
 
 ```
-- [ ] 1. Read before writing: the relevant spec in docs/, neighbouring code, Cargo.toml
+- [ ] 1. Read before writing: the relevant spec in docs/specs/, neighbouring code, Cargo.toml
 - [ ] 2. Design types and signatures first; decide who owns each piece of state
 - [ ] 3. Implement in small steps, running `cargo check` after each
 - [ ] 4. Write or update tests alongside the code (rust-testing skill)

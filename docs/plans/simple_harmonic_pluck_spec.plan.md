@@ -1,6 +1,6 @@
 # Implementation plan: RealSim 001, the damped plucked string
 
-- Spec: `docs/simple_harmonic_pluck_spec.md`
+- Spec: `docs/specs/simple_harmonic_pluck_spec.md`
 - Current code: `Cargo.toml` (package `realsim`, edition 2024, no dependencies, no `[lints]`) and a hello-world
   `src/main.rs`. Toolchain: rustc 1.100.1. cargo-nextest is not installed, so the quality gate runs `cargo test`.
 - Standards: the project skills `rust-implementation`, `rust-testing` and `rust-architecture-review`.
